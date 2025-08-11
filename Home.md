@@ -1,3 +1,4 @@
+# Bedienungsanleitung
 # Bestimmungsgemäßen Gebrauch
 
 Der bestimmungsgemäße Gebrauch der CO2-Ampel besteht darin, die Raumluftqualität zu überwachen. Das Gerät misst den CO2-Gehalt in der Luft und warnt vor hohen Konzentrationen. Ein hoher CO2-Gehalt kann auf unzureichende Belüftung hinweisen und zu einer schlechten Raumluftqualität führen, die sich negativ auf das Wohlbefinden und die Gesundheit auswirken kann.
