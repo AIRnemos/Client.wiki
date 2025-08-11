@@ -26,4 +26,4 @@ Beim ersten Einschalten muss die Ampel konfiguriert werden:
 3. In der Regel öffnet sich automatisch ein Konfigurationsfenster. Falls nicht, rufen Sie im Browser manuell die Adresse http://192.168.1.1/ auf.
 4. Folgen Sie den Anweisungen auf dem Bildschirm.
 
-Hinweis: Beim Wlan-Mode _Nichts_ kann die Ampel aktuell **nicht** zurückgesetzt werden.
+Hinweis: Beim Wlan-Mode _Nichts_ kann die Ampel aktuell **nicht** zurückgesetzt werden und **keine** Updates eingespielt werden.
