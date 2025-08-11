@@ -1,5 +1,5 @@
 # Bedienungsanleitung
-# Bestimmungsgemäßen Gebrauch
+## Bestimmungsgemäßen Gebrauch
 
 Der bestimmungsgemäße Gebrauch der CO2-Ampel besteht darin, die Raumluftqualität zu überwachen. Das Gerät misst den CO2-Gehalt in der Luft und warnt vor hohen Konzentrationen. Ein hoher CO2-Gehalt kann auf unzureichende Belüftung hinweisen und zu einer schlechten Raumluftqualität führen, die sich negativ auf das Wohlbefinden und die Gesundheit auswirken kann.
 
@@ -9,7 +9,7 @@ Die CO2-Ampel warnt mit einer roten Leuchte, wenn der CO2-Gehalt in der Luft üb
 
 Durch regelmäßige Überprüfung und gegebenenfalls Belüftung kann die CO2-Ampel dazu beitragen, eine gesunde Raumluftqualität aufrechtzuerhalten. So kann man sicherstellen, dass der CO2-Gehalt in der Luft unter Kontrolle bleibt und eine gute Raumluftqualität gewährleistet ist, was sich positiv auf das Wohlbefinden und die Gesundheit auswirken kann.
 
-# Inbetriebnahme
+## Inbetriebnahme
 
 1. Schließen Sie die CO2-Ampel mithilfe des mitgelieferten USB-C-Kabels an eine Stromquelle an.
 2. Suchen Sie den USB-C-Anschluss an der Rückseite des Geräts und stecken Sie das eine Ende des Kabels fest hinein.
@@ -17,7 +17,7 @@ Durch regelmäßige Überprüfung und gegebenenfalls Belüftung kann die CO2-Amp
 
 Hinweis: Um eine optimale und sichere Stromversorgung des Geräts zu gewährleisten, empfehlen wir dringend, das mitgelieferte Kabel und Netzteil zu verwenden. Bitte beachten Sie, dass die Verwendung anderer Kabel oder Netzteile zu Leistungsproblemen oder potenziellen Sicherheitsrisiken führen kann.
 
-# Erst-Inbetriebnahme
+## Erst-Inbetriebnahme
 
 Beim ersten Einschalten muss die Ampel konfiguriert werden:
 
